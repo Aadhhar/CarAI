@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+.venv/
+venv/
+.env
+*.log
+
+# Generated neural network models
+MainProject/models/*.npz
+
+# Preserve model directory
+!MainProject/models/.gitkeep
